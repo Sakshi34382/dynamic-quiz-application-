@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+    <div class="bg-white p-6 rounded-lg shadow-lg w-96">
+
+        <h1 class="text-2xl font-bold text-center mb-4">
+            Quiz App
+        </h1>
+
+        <h2 id="question" class="text-lg font-semibold mb-4"></h2>
+
+        <div id="options" class="space-y-2"></div>
+
+        <button id="nextBtn" class="mt-4 w-full bg-blue-500 text-white py-2 rounded hover:bg-blue-600">
+            Next
+        </button>
+
+        <div id="result" class="hidden text-center mt-4"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
